@@ -1,1 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="48" viewBox="0 0 360 48" role="img" aria-label="Visit My Nexus Portfolio">
+  <rect width="360" height="48" rx="7" fill="#00FF99"/>
+  <path d="M18 24 L26 10 L34 24 Z" fill="#050505"/>
+  <text x="46" y="30" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="1.1" fill="#050505">VISIT MY NEXUS PORTFOLIO</text>
+</svg>
 
