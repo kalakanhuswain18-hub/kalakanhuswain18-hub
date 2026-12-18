@@ -14,9 +14,10 @@
 <img src="https://img.shields.io/badge/DATA-ANALYST-00FF99?style=for-the-badge&labelColor=050505"/>
 <img src="https://img.shields.io/badge/OPEN_TO-COLLABORATION-00FF99?style=for-the-badge&labelColor=050505"/>
 
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=kalakanhuswain18-hub&label=PROFILE+VIEWS&color=00FF99&style=for-the-badge"/>
+<br/><br/><a href="https://nexus-portfolio-kks.vercel.app/" target="_blank">
+  <img src="./nexus-portfolio-badge.svg"
+       alt="Visit My Nexus Portfolio"/>
+</a>
 
 </div>
 
